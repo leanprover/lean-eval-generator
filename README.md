@@ -61,3 +61,9 @@ consumer root (`contextRoot` for JSON requests), for example:
 `[{"name": "lean-pool", "moduleRoots": ["LeanPool", "Challenge", "Solution"]}]`.
 The package must be pinned in the existing dependencies. It is included in every
 workspace; imports of its listed module roots in statements or local helpers are rejected.
+
+## Lean toolchain
+
+This repository tracks stable Lean releases (no release candidates). Bumps are
+made by pull request (currently prepared by Kim Morrison's toolchain agent);
+lean-eval then re-pins the new commit.
